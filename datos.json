@@ -1,445 +1,135 @@
 {
   "events": [
     {
-      "id": 617617048,
-      "evento": "Copa Argentina (Final): Boca Juniors vs. Platense",
-      "fecha": "2026-12-02 20:00:00",
-      "competencia": "Liga Profesional Argentina",
-      "logoUrl": "https://angulismotv.pages.dev/assets/logos/competicion/afa.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/boca-juniors.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/platense.png",
-      "canales": [
-        {
-          "name": "TyC Sports",
-          "options": [
-            {
-              "name": "Opción 1 (FL)",
-              "iframe": "https://tvlibre.st/html/fl/?get=VHlDU3BvcnQ"
-            },
-            {
-              "name": "Opción 2",
-              "iframe": "https://la18hd.su/vivo/canales.php?stream=tycsports"
-            },
-            {
-              "name": "Opción 3",
-              "iframe": "https://streamxhd.sbs/live1.php?stream=tycsports"
-            },
-            {
-              "name": "Opción 4",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=tycsports"
-            },
-            {
-              "name": "Opción 5",
-              "iframe": "https://welivesportz.cfd/embed/tycsportarg.php"
-            },
-            {
-              "name": "Opción 6 (Ads)",
-              "iframe": "https://welivesportz.cfd/futbol/tycsportarg.php"
-            },
-            {
-              "name": "Opción 7 (Extensión)",
-              "iframe": "https://bestleague.day/tok.html?get=VHlDU3BvcnQ"
-            }
-          ]
-        },
-        {
-          "name": "WIN Sports",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/return/drm-boca-platense-final.html"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 649736597,
-      "evento": "Primera Nacional: Deportivo Madryn vs. Atlanta",
-      "fecha": "2026-12-02 20:00:00",
-      "competencia": "Liga Profesional Argentina",
-      "logoUrl": "https://angulismotv.pages.dev/assets/logos/competicion/afa.png",
-      "team1Logo": null,
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/atlanta-united.png",
-      "canales": [
-        {
-          "name": "LPF Play",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://bestleague.day/hls.php?id=1"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 194850793,
-      "evento": "Primera Nacional: Colón vs. Tristán Suárez",
-      "fecha": "2026-12-02 20:00:00",
-      "competencia": "Liga Profesional Argentina",
-      "logoUrl": "https://angulismotv.pages.dev/assets/logos/competicion/afa.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/plaza-colonia.png",
+      "id": 251163508,
+      "evento": "Copa Mundial Sub-17: España vs. Republic of Ireland",
+      "fecha": "2026-12-03 13:00:00",
+      "competencia": "Copa Mundial Sub-17",
+      "logoUrl": "https://angulismo-pics.pages.dev/fut.png",
+      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/espana.png",
       "team2Logo": null,
       "canales": [
         {
-          "name": "LPF Play",
+          "name": "DSports+",
           "options": [
             {
               "name": "Opción 1",
-              "iframe": "https://bestleague.day/hls.php?id=2"
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=dsportsplus"
+            },
+            {
+              "name": "Opción 2 (Extensión)",
+              "iframe": "https://bestleague.day/tok.html?get=RHNwb3J0c19QbHVzX1VZ"
             }
           ]
         }
       ]
     },
     {
-      "id": 380861230,
-      "evento": "Liga BetPlay: Once Caldas vs. Medellín",
-      "fecha": "2026-12-02 20:20:00",
-      "competencia": "Liga BetPlay",
-      "logoUrl": "https://angulismo-pics.pages.dev/col.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/once-caldas.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/medellin.png",
-      "canales": [
-        {
-          "name": "WIN Sports+",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=winplus"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 505537701,
-      "evento": "MLS: New England vs. Philadelphia Union",
-      "fecha": "2026-12-02 21:00:00",
-      "competencia": "MLS",
-      "logoUrl": "https://angulismotv.pages.dev/assets/logos/81.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/new-england-nfl.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/philadelphia-union.png",
-      "canales": [
-        {
-          "name": "MLS",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=mls1"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 493042567,
-      "evento": "Brasileirão: Cruzeiro vs. Internacional",
-      "fecha": "2026-12-02 21:30:00",
-      "competencia": "Brasileirão",
-      "logoUrl": "https://angulismo-pics.pages.dev/br.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/cruzeiro.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/internacional.png",
-      "canales": [
-        {
-          "name": "Flow Sports 1",
-          "options": [
-            {
-              "name": "Opción 1 (Extensión)",
-              "iframe": "https://bestleague.day/tok.html?get=RXZlbnRvczFIRA&lang=1"
-            }
-          ]
-        },
-        {
-          "name": "SporTV 1 BR",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=sporttvbr1"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 927300560,
-      "evento": "Brasileirão: Bahia vs. Atlético Mineiro",
-      "fecha": "2026-12-02 21:30:00",
-      "competencia": "Brasileirão",
-      "logoUrl": "https://angulismo-pics.pages.dev/br.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/bahia.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/atletico-mineiro.png",
-      "canales": [
-        {
-          "name": "Flow Sports 2",
-          "options": [
-            {
-              "name": "Opción 1 (Extensión)",
-              "iframe": "https://bestleague.day/tok.html?get=RXZlbnRvc18yX0hE&lang=1"
-            }
-          ]
-        },
-        {
-          "name": "Premiere 7 BR",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=premiere7"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 117298168,
-      "evento": "Brasileirão: RB Bragantino vs. Fluminense",
-      "fecha": "2026-12-02 21:30:00",
-      "competencia": "Brasileirão",
-      "logoUrl": "https://angulismo-pics.pages.dev/br.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/bragantino.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/fluminense.png",
-      "canales": [
-        {
-          "name": "Premiere 2 BR",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=premiere2"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 958633673,
-      "evento": "Brasileirão: Athletico-PR vs. São Paulo",
-      "fecha": "2026-12-02 21:30:00",
-      "competencia": "Brasileirão",
-      "logoUrl": "https://angulismo-pics.pages.dev/br.png",
-      "team1Logo": null,
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/sao-paulo.png",
-      "canales": [
-        {
-          "name": "Premiere 8 BR",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=premiere8"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 204746154,
-      "evento": "Brasileirão: Flamengo vs. Chapecoense",
-      "fecha": "2026-12-02 21:30:00",
-      "competencia": "Brasileirão",
-      "logoUrl": "https://angulismo-pics.pages.dev/br.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/flamengo.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/chapecoense.png",
-      "canales": [
-        {
-          "name": "Premiere 1 BR",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=premiere1"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 538960048,
-      "evento": "Brasileirão: Grêmio vs. Mirassol",
-      "fecha": "2026-12-02 21:30:00",
-      "competencia": "Brasileirão",
-      "logoUrl": "https://angulismo-pics.pages.dev/br.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/gremio.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/mirassol.png",
-      "canales": [
-        {
-          "name": "Premiere 4 BR",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=premiere4"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 513046434,
-      "evento": "Brasileirão: Palmeiras vs. Coritiba",
-      "fecha": "2026-12-02 21:30:00",
-      "competencia": "Brasileirão",
-      "logoUrl": "https://angulismo-pics.pages.dev/br.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/palmeiras.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/coritiba.png",
-      "canales": [
-        {
-          "name": "Premiere 3 BR",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=premiere3"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 316738536,
-      "evento": "Brasileirão: Remo vs. Corinthians",
-      "fecha": "2026-12-02 21:30:00",
-      "competencia": "Brasileirão",
-      "logoUrl": "https://angulismo-pics.pages.dev/br.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/remo.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/corinthians.png",
-      "canales": [
-        {
-          "name": "Premiere 6 BR",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=premiere6"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 479260396,
-      "evento": "Brasileirão: Santos vs. Botafogo",
-      "fecha": "2026-12-02 21:30:00",
-      "competencia": "Brasileirão",
-      "logoUrl": "https://angulismo-pics.pages.dev/br.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/santos.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/botafogo.png",
-      "canales": [
-        {
-          "name": "Premiere 5 BR",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=premiere5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 938101142,
-      "evento": "Brasileirão: Vasco da Gama vs. Vitória",
-      "fecha": "2026-12-02 21:30:00",
-      "competencia": "Brasileirão",
-      "logoUrl": "https://angulismo-pics.pages.dev/br.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/vasco-da-gama.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/vitoria.png",
-      "canales": [
-        {
-          "name": "Amazon",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=amazon1"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 856333576,
-      "evento": "NHL: Tampa Bay Lightning vs. Montreal Canadiens",
-      "fecha": "2026-12-02 21:30:00",
-      "competencia": "Eventos",
+      "id": 423280735,
+      "evento": "Saudi Pro League: Al Hilal vs. Diriyah",
+      "fecha": "2026-12-03 14:30:00",
+      "competencia": "Liga Saudí",
       "logoUrl": "https://angulismo-pics.pages.dev/fut.png",
       "team1Logo": null,
       "team2Logo": null,
       "canales": [
         {
-          "name": "ESPN 3",
-          "options": [
-            {
-              "name": "Opción 1 (FL)",
-              "iframe": "https://tvlibre.st/html/fl/?get=RVNQTjM"
-            },
-            {
-              "name": "Opción 2",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=espn3"
-            },
-            {
-              "name": "Opción 3",
-              "iframe": "https://la18hd.su/vivo/canales.php?stream=espn3"
-            },
-            {
-              "name": "Opción 4",
-              "iframe": "https://streamxhd.sbs/live1.php?stream=espn3"
-            },
-            {
-              "name": "Opción 5",
-              "iframe": "https://welivesportz.cfd/embed/espn3col.php"
-            },
-            {
-              "name": "Opción 6 (Extensión)",
-              "iframe": "https://bestleague.day/tok.html?get=RVNQTjM"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 738429252,
-      "evento": "Liga BetPlay: Atlético Nacional vs. Santa Fe",
-      "fecha": "2026-12-02 22:30:00",
-      "competencia": "Liga BetPlay",
-      "logoUrl": "https://angulismo-pics.pages.dev/col.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/atletico-nacional.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/union-santa-fe.png",
-      "canales": [
-        {
-          "name": "WIN Sports+",
+          "name": "FOX Deportes",
           "options": [
             {
               "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=winplus"
+              "iframe": "https://streamtp99a.sbs/return/drm-fox-deportes-fullhd.html"
+            },
+            {
+              "name": "Opción 2 (Ads)",
+              "iframe": "https://welivesportz.cfd/futbol/foxdeportes.php"
             }
           ]
         }
       ]
     },
     {
-      "id": 604793534,
-      "evento": "MLS: St. Louis City vs. Los Angeles FC",
-      "fecha": "2026-12-02 22:30:00",
-      "competencia": "MLS",
-      "logoUrl": "https://angulismotv.pages.dev/assets/logos/81.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/st-louis-city-sc.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/los-angeles-fc.png",
+      "id": 498218960,
+      "evento": "Copa del Rey: CD Coria vs. Málaga",
+      "fecha": "2026-12-03 17:00:00",
+      "competencia": "LaLiga",
+      "logoUrl": "https://angulismo-pics.pages.dev/es.png",
+      "team1Logo": null,
+      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/malaga-cf.png",
       "canales": [
         {
-          "name": "MLS",
+          "name": "ESPN+",
           "options": [
             {
               "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/jwplayer1.php?stream=mls2"
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=espnplus5"
             }
           ]
         }
       ]
     },
     {
-      "id": 161528960,
-      "evento": "Liga MX: Toluca vs. Cruz Azul",
-      "fecha": "2026-12-02 23:00:00",
+      "id": 344901563,
+      "evento": "Copa del Rey: Amorebieta vs. Osasuna",
+      "fecha": "2026-12-03 17:00:00",
+      "competencia": "LaLiga",
+      "logoUrl": "https://angulismo-pics.pages.dev/es.png",
+      "team1Logo": null,
+      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/osasuna.png",
+      "canales": [
+        {
+          "name": "ESPN+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=espnplus4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 851563897,
+      "evento": "Primera División: Liverpool vs. Peñarol",
+      "fecha": "2026-12-03 20:00:00",
+      "competencia": "Primera División Uruguay",
+      "logoUrl": "https://angulismotv.pages.dev/assets/logos/56.png",
+      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/liverpool.png",
+      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/penarol.png",
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 732702339,
+      "evento": "Liga MX: Monterrey vs. Guadalajara",
+      "fecha": "2026-12-04 00:00:00",
       "competencia": "Liga MX",
       "logoUrl": "https://angulismo-pics.pages.dev/mx.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/toluca.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/cruz-azul.png",
+      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/monterrey.png",
+      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/chivas-de-guadalajara.png",
       "canales": [
+        {
+          "name": "Azteca 7 MX",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=azteca7"
+            },
+            {
+              "name": "Opción 2 (Ads)",
+              "iframe": "https://welivesportz.cfd/futbol/azteca7mx.php"
+            }
+          ]
+        },
         {
           "name": "Canal 5 MX",
           "options": [
