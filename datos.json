@@ -1,117 +1,9 @@
 {
   "events": [
     {
-      "id": 853257159,
-      "evento": "ATP: Next Gen ATP Finals (Ruedas Preliminares - Día #2)",
-      "fecha": "2026-12-10 10:00:00",
-      "competencia": "ATP WTA",
-      "logoUrl": "https://images.seeklogo.com/logo-png/24/1/tenis-logo-png_seeklogo-240691.png",
-      "team1Logo": null,
-      "team2Logo": null,
-      "canales": [
-        {
-          "name": "ESPN 2",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://tvlibre.st/html/fl/?get=RVNQTjJfQXJn"
-            },
-            {
-              "name": "Opción 2",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=espn2"
-            },
-            {
-              "name": "Opción 3",
-              "iframe": "https://la18hd.su/vivo/canales.php?stream=espn2"
-            },
-            {
-              "name": "Opción 4",
-              "iframe": "https://streamxhd1.com/live1.php?stream=espn2"
-            },
-            {
-              "name": "Opción 5",
-              "iframe": "https://welivesportz.cfd/embed/espn2col.php"
-            },
-            {
-              "name": "Opción 6 (Ads)",
-              "iframe": "https://welivesportz.cfd/futbol/espn2arg.php"
-            },
-            {
-              "name": "Opción 7 (Extensión)",
-              "iframe": "https://bestleague.day/tok.html?get=RVNQTjJfQXJn"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 732609212,
-      "evento": "Copa Mundial Sub-17: España vs. Senegal",
-      "fecha": "2026-12-10 10:00:00",
-      "competencia": "Copa Mundial Sub-17",
-      "logoUrl": "https://angulismo-pics.pages.dev/fut.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/espana.png",
-      "team2Logo": null,
-      "canales": [
-        {
-          "name": "DSports",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/return/drm-dsports-fullHD-recomendado.html"
-            },
-            {
-              "name": "Opción 2",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=dsports"
-            },
-            {
-              "name": "Opción 3 (Ads)",
-              "iframe": "https://welivesportz.cfd/futbol/directvarg.php"
-            },
-            {
-              "name": "Opción 4 (Extensión)",
-              "iframe": "https://bestleague.day/tok.html?get=RFNwb3J0c18x"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 163666661,
-      "evento": "Copa Mundial Sub-17: Francia vs. Italia",
-      "fecha": "2026-12-10 12:00:00",
-      "competencia": "Copa Mundial Sub-17",
-      "logoUrl": "https://angulismo-pics.pages.dev/fut.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/francia.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/italia.png",
-      "canales": [
-        {
-          "name": "DSports",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/return/drm-dsports-fullHD-recomendado.html"
-            },
-            {
-              "name": "Opción 2",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=dsports"
-            },
-            {
-              "name": "Opción 3 (Ads)",
-              "iframe": "https://welivesportz.cfd/futbol/directvarg.php"
-            },
-            {
-              "name": "Opción 4 (Extensión)",
-              "iframe": "https://bestleague.day/tok.html?get=RFNwb3J0c18x"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 144382020,
+      "id": 120976789,
       "evento": "UEFA Conference League: Kairat vs. CSU Craiova",
-      "fecha": "2026-12-10 12:30:00",
+      "fecha": "2026-12-11 12:30:00",
       "competencia": "UEFA Conference League",
       "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
       "team1Logo": null,
@@ -129,14 +21,43 @@
       ]
     },
     {
-      "id": 138571454,
+      "id": 669812399,
+      "evento": "UEFA Europa League: Celje vs. Olympiakos Piraeus",
+      "fecha": "2026-12-11 14:45:00",
+      "competencia": "UEFA Europa League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaleague/2024/logos/logo_light.png",
+      "team1Logo": null,
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 595160547,
       "evento": "UEFA Europa League: Rennes vs. Dinamo Zagreb",
-      "fecha": "2026-12-10 14:45:00",
+      "fecha": "2026-12-11 14:45:00",
       "competencia": "UEFA Europa League",
       "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaleague/2024/logos/logo_light.png",
       "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/rennes.png",
       "team2Logo": null,
       "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney4"
+            }
+          ]
+        },
         {
           "name": "ESPN 3",
           "options": [
@@ -149,9 +70,29 @@
       ]
     },
     {
-      "id": 146462032,
+      "id": 814590804,
+      "evento": "UEFA Europa League: Omonia Nicosia vs. Celtic",
+      "fecha": "2026-12-11 14:45:00",
+      "competencia": "UEFA Europa League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaleague/2024/logos/logo_light.png",
+      "team1Logo": null,
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 551465693,
       "evento": "UEFA Europa League: Olympique Marseille vs. Celta de Vigo",
-      "fecha": "2026-12-10 14:45:00",
+      "fecha": "2026-12-11 14:45:00",
       "competencia": "UEFA Europa League",
       "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaleague/2024/logos/logo_light.png",
       "team1Logo": null,
@@ -161,8 +102,8 @@
           "name": "Disney+",
           "options": [
             {
-              "name": "Opción 1 (Extensión)",
-              "iframe": "https://bestleague.day/tok.html?get=RVNQTjM"
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney3"
             }
           ]
         },
@@ -182,14 +123,23 @@
       ]
     },
     {
-      "id": 868746391,
+      "id": 873604642,
       "evento": "UEFA Europa League: Jagiellonia Białystok vs. Crystal Palace",
-      "fecha": "2026-12-10 14:45:00",
+      "fecha": "2026-12-11 14:45:00",
       "competencia": "UEFA Europa League",
       "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaleague/2024/logos/logo_light.png",
       "team1Logo": null,
       "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/crystal-palace.png",
       "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney6"
+            }
+          ]
+        },
         {
           "name": "ESPN 5",
           "options": [
@@ -222,14 +172,23 @@
       ]
     },
     {
-      "id": 638046779,
+      "id": 444229654,
       "evento": "UEFA Europa League: Hapoel Be'er Sheva vs. Juventus",
-      "fecha": "2026-12-10 14:45:00",
+      "fecha": "2026-12-11 14:45:00",
       "competencia": "UEFA Europa League",
       "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaleague/2024/logos/logo_light.png",
       "team1Logo": null,
       "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/juventus.png",
       "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney2"
+            }
+          ]
+        },
         {
           "name": "ESPN",
           "options": [
@@ -266,14 +225,23 @@
       ]
     },
     {
-      "id": 337694204,
+      "id": 551199785,
       "evento": "UEFA Europa League: AZ vs. Sturm Graz",
-      "fecha": "2026-12-10 14:45:00",
+      "fecha": "2026-12-11 14:45:00",
       "competencia": "UEFA Europa League",
       "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaleague/2024/logos/logo_light.png",
       "team1Logo": null,
       "team2Logo": null,
       "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney5"
+            }
+          ]
+        },
         {
           "name": "ESPN 4",
           "options": [
@@ -306,14 +274,43 @@
       ]
     },
     {
-      "id": 543610381,
+      "id": 420598738,
+      "evento": "UEFA Europa League: Ararat-Armenia vs. NEC",
+      "fecha": "2026-12-11 14:45:00",
+      "competencia": "UEFA Europa League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaleague/2024/logos/logo_light.png",
+      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/armenia.png",
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 142400704,
       "evento": "UEFA Europa League: Anderlecht vs. Hoffenheim",
-      "fecha": "2026-12-10 14:45:00",
+      "fecha": "2026-12-11 14:45:00",
       "competencia": "UEFA Europa League",
       "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaleague/2024/logos/logo_light.png",
       "team1Logo": null,
       "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/hoffenheim.png",
       "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney7"
+            }
+          ]
+        },
         {
           "name": "ESPN 7",
           "options": [
@@ -338,14 +335,223 @@
       ]
     },
     {
-      "id": 955490151,
+      "id": 925757405,
+      "evento": "UEFA Conference League: Brann vs. Sporting Braga",
+      "fecha": "2026-12-11 14:45:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
+      "team1Logo": null,
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 799169448,
+      "evento": "UEFA Conference League: København vs. Lugano",
+      "fecha": "2026-12-11 14:45:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
+      "team1Logo": null,
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 637654411,
+      "evento": "UEFA Conference League: Freiburg vs. Panathinaikos",
+      "fecha": "2026-12-11 14:45:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
+      "team1Logo": null,
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 227771176,
+      "evento": "UEFA Conference League: Getafe vs. Inter Club d'Escaldes",
+      "fecha": "2026-12-11 14:45:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
+      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/getafe-cf.png",
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 494179186,
+      "evento": "UEFA Conference League: Iberia 1999 vs. Crvena Zvezda",
+      "fecha": "2026-12-11 14:45:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
+      "team1Logo": null,
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 934919324,
+      "evento": "UEFA Conference League: KuPS vs. CSKA Sofia",
+      "fecha": "2026-12-11 14:45:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
+      "team1Logo": null,
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney17"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 192288132,
+      "evento": "UEFA Conference League: Lincoln Red Imps vs. Midtjylland",
+      "fecha": "2026-12-11 14:45:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
+      "team1Logo": null,
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 684922507,
+      "evento": "UEFA Conference League: Trabzonspor vs. Jablonec",
+      "fecha": "2026-12-11 14:45:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
+      "team1Logo": null,
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney19"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 548119268,
+      "evento": "UEFA Conference League: Riga vs. Atalanta",
+      "fecha": "2026-12-11 14:45:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
+      "team1Logo": null,
+      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/atalanta.png",
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 855738784,
+      "evento": "UEFA Europa League: Salzburg vs. Sparta Praha",
+      "fecha": "2026-12-11 17:00:00",
+      "competencia": "UEFA Europa League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaleague/2024/logos/logo_light.png",
+      "team1Logo": null,
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 664028378,
       "evento": "UEFA Europa League: Milan vs. Sunderland",
-      "fecha": "2026-12-10 17:00:00",
+      "fecha": "2026-12-11 17:00:00",
       "competencia": "UEFA Europa League",
       "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaleague/2024/logos/logo_light.png",
       "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/ac-milan.png",
       "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/sunderland.png",
       "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney20"
+            }
+          ]
+        },
         {
           "name": "ESPN",
           "options": [
@@ -382,14 +588,23 @@
       ]
     },
     {
-      "id": 348815961,
+      "id": 407374212,
       "evento": "UEFA Europa League: Bayer Leverkusen vs. Beşiktaş",
-      "fecha": "2026-12-10 17:00:00",
+      "fecha": "2026-12-11 17:00:00",
       "competencia": "UEFA Europa League",
       "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaleague/2024/logos/logo_light.png",
       "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/bayer-leverkusen.png",
       "team2Logo": null,
       "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney3"
+            }
+          ]
+        },
         {
           "name": "ESPN 4",
           "options": [
@@ -422,14 +637,23 @@
       ]
     },
     {
-      "id": 926461058,
+      "id": 726494703,
       "evento": "UEFA Europa League: Benfica vs. OFI",
-      "fecha": "2026-12-10 17:00:00",
+      "fecha": "2026-12-11 17:00:00",
       "competencia": "UEFA Europa League",
       "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaleague/2024/logos/logo_light.png",
       "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/benfica.png",
       "team2Logo": null,
       "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney1"
+            }
+          ]
+        },
         {
           "name": "ESPN 2",
           "options": [
@@ -466,14 +690,23 @@
       ]
     },
     {
-      "id": 939402486,
+      "id": 398911667,
       "evento": "UEFA Europa League: AFC Bournemouth vs. Viktoria Plzeň",
-      "fecha": "2026-12-10 17:00:00",
+      "fecha": "2026-12-11 17:00:00",
       "competencia": "UEFA Europa League",
       "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaleague/2024/logos/logo_light.png",
       "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/bournemouth.png",
       "team2Logo": null,
       "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney5"
+            }
+          ]
+        },
         {
           "name": "ESPN 7",
           "options": [
@@ -498,14 +731,63 @@
       ]
     },
     {
-      "id": 624683075,
+      "id": 874870731,
+      "evento": "UEFA Europa League: Lech Poznań vs. Ferencváros",
+      "fecha": "2026-12-11 17:00:00",
+      "competencia": "UEFA Europa League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaleague/2024/logos/logo_light.png",
+      "team1Logo": null,
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney6"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 489186485,
+      "evento": "UEFA Europa League: Levski Sofia vs. Lillestrøm",
+      "fecha": "2026-12-11 17:00:00",
+      "competencia": "UEFA Europa League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaleague/2024/logos/logo_light.png",
+      "team1Logo": null,
+      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/lille.png",
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 436708102,
       "evento": "UEFA Europa League: Olympique Lyonnais vs. Union Saint-Gilloise",
-      "fecha": "2026-12-10 17:00:00",
+      "fecha": "2026-12-11 17:00:00",
       "competencia": "UEFA Europa League",
       "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaleague/2024/logos/logo_light.png",
       "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/lyon.png",
       "team2Logo": null,
       "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney2"
+            }
+          ]
+        },
         {
           "name": "ESPN 3",
           "options": [
@@ -538,9 +820,189 @@
       ]
     },
     {
-      "id": 195256321,
+      "id": 428965342,
+      "evento": "UEFA Europa League: Real Sociedad vs. Torreense",
+      "fecha": "2026-12-11 17:00:00",
+      "competencia": "UEFA Europa League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaleague/2024/logos/logo_light.png",
+      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/real-sociedad.png",
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 412017688,
+      "evento": "UEFA Conference League: Thun vs. Gent",
+      "fecha": "2026-12-11 17:00:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
+      "team1Logo": null,
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney9"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 344398695,
+      "evento": "UEFA Conference League: Sint-Truiden vs. Ajax",
+      "fecha": "2026-12-11 17:00:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
+      "team1Logo": null,
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 475017625,
+      "evento": "UEFA Conference League: Mjällby vs. Paphos",
+      "fecha": "2026-12-11 17:00:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
+      "team1Logo": null,
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney11"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 611313298,
+      "evento": "UEFA Conference League: Hearts vs. Borac Banja Luka",
+      "fecha": "2026-12-11 17:00:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
+      "team1Logo": null,
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney12"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 496758495,
+      "evento": "UEFA Conference League: Hajduk Split vs. Nordsjælland",
+      "fecha": "2026-12-11 17:00:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
+      "team1Logo": null,
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 217569252,
+      "evento": "UEFA Conference League: Egnatia Rrogozhinë vs. Kauno Žalgiris",
+      "fecha": "2026-12-11 17:00:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
+      "team1Logo": null,
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 910138064,
+      "evento": "UEFA Conference League: Brighton & Hove Albion vs. Monaco",
+      "fecha": "2026-12-11 17:00:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
+      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/brighton.png",
+      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/monaco.png",
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney15"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 465628908,
+      "evento": "UEFA Conference League: AGF vs. Twente",
+      "fecha": "2026-12-11 17:00:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
+      "team1Logo": null,
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney16"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 952931596,
       "evento": "Básquetbol: Clutch vs. Avengers: Doomsday - El Gran Duelo",
-      "fecha": "2026-12-10 20:00:00",
+      "fecha": "2026-12-11 20:00:00",
       "competencia": "Eventos",
       "logoUrl": "https://angulismo-pics.pages.dev/fut.png",
       "team1Logo": null,
@@ -578,9 +1040,9 @@
       ]
     },
     {
-      "id": 369064351,
+      "id": 320132030,
       "evento": "NHL: Pittsburgh Penguins vs. Florida Panthers | En español",
-      "fecha": "2026-12-10 21:00:00",
+      "fecha": "2026-12-11 21:00:00",
       "competencia": "Eventos",
       "logoUrl": "https://angulismo-pics.pages.dev/fut.png",
       "team1Logo": null,
@@ -618,9 +1080,9 @@
       ]
     },
     {
-      "id": 400364978,
+      "id": 847882167,
       "evento": "Liga MX (Final 1/2): Cruz Azul vs. Guadalajara",
-      "fecha": "2026-12-10 23:00:00",
+      "fecha": "2026-12-11 23:00:00",
       "competencia": "Liga MX",
       "logoUrl": "https://angulismo-pics.pages.dev/mx.png",
       "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/cruz-azul.png",
