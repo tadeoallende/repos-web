@@ -669,7 +669,7 @@
       "competencia": "Mundial 2026",
       "logoUrl": "https://angulismo-pics.pages.dev/fut.png",
       "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/palmeiras.png",
-      "team2Logo": null,
+      "team2Logo": "",
       "canales": [
         {
           "name": "SporTV 1 BR",
@@ -677,6 +677,10 @@
             {
               "name": "Opción 1",
               "iframe": "https://streamtp99a.sbs/jwplayer1.php?stream=sportv1"
+            },
+            {
+              "name": "Opción 2",
+              "iframe": "https://streamvv-123.xyz/global2.php?stream=sportv1"
             }
           ]
         },
