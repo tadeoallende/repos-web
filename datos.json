@@ -1,133 +1,177 @@
 {
   "events": [
     {
-      "id": 949466223,
-      "evento": "Bundesliga: Werder Bremen vs. Bayer Leverkusen",
-      "fecha": "2026-12-13 15:30:00",
-      "competencia": "Bundesliga",
-      "logoUrl": "https://angulismo-pics.pages.dev/alem.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/werder-bremen.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/bayer-leverkusen.png",
-      "canales": [
-        {
-          "name": "Disney+",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney17"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 713042831,
-      "evento": "Premier League: Crystal Palace vs. Manchester United",
-      "fecha": "2026-12-13 16:00:00",
-      "competencia": "Premier League",
-      "logoUrl": "https://angulismo-pics.pages.dev/en.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/crystal-palace.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/manchester-united.png",
-      "canales": [
-        {
-          "name": "Disney+",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney18"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 772745063,
-      "evento": "Eredivisie: Ajax vs. Cambuur",
-      "fecha": "2026-12-13 16:00:00",
-      "competencia": "Eredivisie",
+      "id": 367044437,
+      "evento": "Super Lig: Gaziantep FK vs. Beşiktaş",
+      "fecha": "2026-12-14 14:00:00",
+      "competencia": "Süper Lig (Turquía)",
       "logoUrl": "https://angulismo-pics.pages.dev/fut.png",
       "team1Logo": null,
       "team2Logo": null,
       "canales": [
         {
-          "name": "Disney+",
+          "name": "ESPN 7",
           "options": [
             {
               "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney19"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 380417073,
-      "evento": "Serie A: Napoli vs. Milan",
-      "fecha": "2026-12-13 16:45:00",
-      "competencia": "Serie A",
-      "logoUrl": "https://angulismo-pics.pages.dev/ital.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/napoli.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/ac-milan.png",
-      "canales": [
-        {
-          "name": "Disney+",
-          "options": [
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=espn7"
+            },
             {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney20"
+              "name": "Opción 2",
+              "iframe": "https://la18hd.su/vivo/canales.php?stream=espn7"
+            },
+            {
+              "name": "Opción 3",
+              "iframe": "https://streamxhd1.com/live1.php?stream=espn7"
+            },
+            {
+              "name": "Opción 4",
+              "iframe": "https://welivesportz.cfd/embed/espn7col.php"
             }
           ]
         },
         {
-          "name": "ESPN",
+          "name": "FOX Sports",
           "options": [
             {
               "name": "Opción 1",
-              "iframe": "https://tvlibre.st/html/fl/?get=RVNQTjJIRA"
+              "iframe": "https://tvlibre.st/html/fl/?get=Rm94U3BvcnRzMkhE"
             },
             {
               "name": "Opción 2",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=espn"
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=fox2ar"
             },
             {
               "name": "Opción 3",
-              "iframe": "https://la18hd.su/vivo/canales.php?stream=espn"
+              "iframe": "https://la18hd.su/vivo/canales.php?stream=foxsports2"
             },
             {
-              "name": "Opción 4",
-              "iframe": "https://streamxhd1.com/live1.php?stream=espn"
+              "name": "Opción 4 (Ads)",
+              "iframe": "https://welivesportz.cfd/futbol/foxsp1arg.php"
             },
             {
-              "name": "Opción 5",
-              "iframe": "https://welivesportz.cfd/embed/espn1col.php"
-            },
-            {
-              "name": "Opción 6 (Ads)",
-              "iframe": "https://welivesportz.cfd/futbol/espn1arg.php"
-            },
-            {
-              "name": "Opción 7 (Extensión)",
-              "iframe": "https://bestleague.day/tok.html?get=RVNQTjJIRA"
+              "name": "Opción 5 (Extensión)",
+              "iframe": "https://bestleague.day/tok.html?get=Rm94U3BvcnRzMkhE"
             }
           ]
         }
       ]
     },
     {
-      "id": 893880106,
-      "evento": "Ligue 1: Olympique Lyonnais vs. Olympique Marseille",
-      "fecha": "2026-12-13 16:45:00",
-      "competencia": "Ligue 1",
-      "logoUrl": "https://angulismo-pics.pages.dev/fr.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/lyon.png",
-      "team2Logo": null,
+      "id": 426122670,
+      "evento": "Serie A: Atalanta vs. Genoa",
+      "fecha": "2026-12-14 14:30:00",
+      "competencia": "Serie A",
+      "logoUrl": "https://angulismo-pics.pages.dev/ital.png",
+      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/atalanta.png",
+      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/genoa.png",
+      "canales": [
+        {
+          "name": "ESPN 5",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://tvlibre.st/html/fl/?get=RVNQTjQ="
+            },
+            {
+              "name": "Opción 2",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=espn5"
+            },
+            {
+              "name": "Opción 3",
+              "iframe": "https://la18hd.su/vivo/canales.php?stream=espn5"
+            },
+            {
+              "name": "Opción 4",
+              "iframe": "https://streamxhd1.com/live1.php?stream=espn5"
+            },
+            {
+              "name": "Opción 5",
+              "iframe": "https://welivesportz.cfd/embed/espn5col.php"
+            },
+            {
+              "name": "Opción 6 (Extensión)",
+              "iframe": "https://bestleague.day/tok.html?get=RVNQTjQ="
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 551024554,
+      "evento": "LaLiga 2: Eldense vs. FC Andorra",
+      "fecha": "2026-12-14 16:30:00",
+      "competencia": "LaLiga",
+      "logoUrl": "https://angulismo-pics.pages.dev/es.png",
+      "team1Logo": null,
+      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/andorra.png",
+      "canales": [
+        {
+          "name": "LaLigaTV Hypermotion",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=hyper1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 612407527,
+      "evento": "Serie A: Juventus vs. Monza",
+      "fecha": "2026-12-14 16:45:00",
+      "competencia": "Serie A",
+      "logoUrl": "https://angulismo-pics.pages.dev/ital.png",
+      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/juventus.png",
+      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/monza.png",
+      "canales": [
+        {
+          "name": "ESPN 5",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://tvlibre.st/html/fl/?get=RVNQTjQ="
+            },
+            {
+              "name": "Opción 2",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=espn5"
+            },
+            {
+              "name": "Opción 3",
+              "iframe": "https://la18hd.su/vivo/canales.php?stream=espn5"
+            },
+            {
+              "name": "Opción 4",
+              "iframe": "https://streamxhd1.com/live1.php?stream=espn5"
+            },
+            {
+              "name": "Opción 5",
+              "iframe": "https://welivesportz.cfd/embed/espn5col.php"
+            },
+            {
+              "name": "Opción 6 (Extensión)",
+              "iframe": "https://bestleague.day/tok.html?get=RVNQTjQ="
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 685219907,
+      "evento": "Premier League: Hull City vs. Tottenham Hotspur",
+      "fecha": "2026-12-14 17:00:00",
+      "competencia": "Premier League",
+      "logoUrl": "https://angulismo-pics.pages.dev/en.png",
+      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/hull-city.png",
+      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/tottenham.png",
       "canales": [
         {
           "name": "Disney+",
           "options": [
             {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney1"
+              "name": "Opción 1 (Extensión)",
+              "iframe": "https://bestleague.day/tok.html?get=RVNQTjJIRA"
             }
           ]
         },
@@ -136,44 +180,24 @@
           "options": [
             {
               "name": "Opción 1",
-              "iframe": "https://tvlibre.st/html/fl/?get=RVNQTjJfQXJn"
-            },
-            {
-              "name": "Opción 2",
               "iframe": "https://streamtp99a.sbs/global1.php?stream=espn2"
             },
             {
-              "name": "Opción 3",
-              "iframe": "https://la18hd.su/vivo/canales.php?stream=espn2"
-            },
-            {
-              "name": "Opción 4",
-              "iframe": "https://streamxhd1.com/live1.php?stream=espn2"
-            },
-            {
-              "name": "Opción 5",
-              "iframe": "https://welivesportz.cfd/embed/espn2col.php"
-            },
-            {
-              "name": "Opción 6 (Ads)",
+              "name": "Opción 2 (Ads)",
               "iframe": "https://welivesportz.cfd/futbol/espn2arg.php"
-            },
-            {
-              "name": "Opción 7 (Extensión)",
-              "iframe": "https://bestleague.day/tok.html?get=RVNQTjJfQXJn"
             }
           ]
         }
       ]
     },
     {
-      "id": 632021846,
-      "evento": "LaLiga: Real Madrid vs. Osasuna",
-      "fecha": "2026-12-13 17:00:00",
+      "id": 858213930,
+      "evento": "LaLiga: Espanyol vs. Celta de Vigo",
+      "fecha": "2026-12-14 17:00:00",
       "competencia": "LaLiga",
       "logoUrl": "https://angulismo-pics.pages.dev/es.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/real-madrid.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/osasuna.png",
+      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/rcd-espanyol.png",
+      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/celta-de-vigo.png",
       "canales": [
         {
           "name": "DSports",
@@ -208,53 +232,13 @@
       ]
     },
     {
-      "id": 369870413,
-      "evento": "LaLiga 2: Real Valladolid vs. Tenerife",
-      "fecha": "2026-12-13 17:00:00",
-      "competencia": "LaLiga",
-      "logoUrl": "https://angulismo-pics.pages.dev/es.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/valladolid-es.png",
-      "team2Logo": null,
-      "canales": [
-        {
-          "name": "LaLigaTV Hypermotion",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=hyper1"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 199926879,
-      "evento": "Primera B (Final 1/2): Deportivo Camioneros vs. Arsenal",
-      "fecha": "2026-12-13 17:00:00",
-      "competencia": "Liga Profesional Argentina",
-      "logoUrl": "https://angulismotv.pages.dev/assets/logos/competicion/afa.png",
-      "team1Logo": null,
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/arsenal.png",
-      "canales": [
-        {
-          "name": "LPF Play",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://bestleague.day/hls.php?id=1"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 202668850,
-      "evento": "Primeira Liga: Porto vs. Estrela",
-      "fecha": "2026-12-13 17:30:00",
+      "id": 924417341,
+      "evento": "Primeira Liga: Benfica vs. Sporting Braga",
+      "fecha": "2026-12-14 17:15:00",
       "competencia": "Primeira Liga",
       "logoUrl": "https://angulismo-pics.pages.dev/pt.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/fc-porto.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/estrela-da-amadora.png",
+      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/benfica.png",
+      "team2Logo": null,
       "canales": [
         {
           "name": "DSports",
@@ -272,207 +256,64 @@
       ]
     },
     {
-      "id": 483278022,
-      "evento": "Amistoso Internacional: EE. UU. vs. Jamaica",
-      "fecha": "2026-12-13 17:30:00",
-      "competencia": "Fútbol Amistoso",
-      "logoUrl": "https://angulismo-pics.pages.dev/fut.png",
-      "team1Logo": null,
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/jamaica.png",
+      "id": 587261833,
+      "evento": "Primera División: Universidad Católica vs. Everton",
+      "fecha": "2026-12-14 20:00:00",
+      "competencia": "Primera División Chile",
+      "logoUrl": "https://tvtveshd.com/iconos/chile.png",
+      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/universidad-catolica.png",
+      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/everton.png",
       "canales": [
         {
-          "name": "Disney+",
+          "name": "MAX",
           "options": [
             {
               "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney2"
-            }
-          ]
-        },
-        {
-          "name": "Telemundo",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=telemundo"
-            },
-            {
-              "name": "Opción 2 (Ads)",
-              "iframe": "https://welivesportz.cfd/futbol/telemundo.php"
-            }
-          ]
-        },
-        {
-          "name": "Universo",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=universo"
-            },
-            {
-              "name": "Opción 2 (Ads)",
-              "iframe": "https://welivesportz.cfd/futbol/universo.php"
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=max1"
             }
           ]
         }
       ]
     },
     {
-      "id": 550196142,
-      "evento": "Copa Chile (Final): Colo-Colo vs. Universidad Chile",
-      "fecha": "2026-12-13 18:00:00",
-      "competencia": "Copa Chile",
-      "logoUrl": "https://bestleague.world/jr/35.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/colo-colo.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/chile.png",
-      "canales": [
-        {
-          "name": "TNT Sports Chile",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=tntsportscl"
-            },
-            {
-              "name": "Opción 2 (Ads)",
-              "iframe": "https://welivesportz.cfd/futbol/tntsportchile.php"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 699618834,
-      "evento": "Liga 1 (Final 2/2): Alianza Lima vs. Universitario",
-      "fecha": "2026-12-13 19:00:00",
-      "competencia": "Liga 1 (Perú)",
-      "logoUrl": "https://bestleague.world/jr/127.png",
-      "team1Logo": null,
-      "team2Logo": null,
-      "canales": [
-        {
-          "name": "Liga 1 Max",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=liga1max"
-            },
-            {
-              "name": "Opción 2 (Ads)",
-              "iframe": "https://welivesportz.cfd/futbol/liga1max.php"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 197796419,
-      "evento": "Primera Nacional (Final 1/2): Colón vs. Deportivo Madryn",
-      "fecha": "2026-12-13 20:00:00",
-      "competencia": "Liga Profesional Argentina",
-      "logoUrl": "https://angulismotv.pages.dev/assets/logos/competicion/afa.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/plaza-colonia.png",
-      "team2Logo": null,
-      "canales": [
-        {
-          "name": "LPF Play",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://bestleague.day/hls.php?id=2"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 785719225,
-      "evento": "Liga BetPlay (Final 1/2): Santa Fe vs. Atlético Bucaramanga",
-      "fecha": "2026-12-13 20:30:00",
-      "competencia": "Liga BetPlay",
-      "logoUrl": "https://angulismo-pics.pages.dev/col.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/union-santa-fe.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/atletico-bucaramanga.png",
-      "canales": [
-        {
-          "name": "WIN Sports+",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=winplus"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 331331172,
-      "evento": "NFL: Buffalo Bills vs. Green Bay Packers",
-      "fecha": "2026-12-13 22:00:00",
+      "id": 678876781,
+      "evento": "NFL: Pittsburgh Steelers vs. Jacksonville Jaguars",
+      "fecha": "2026-12-14 22:00:00",
       "competencia": "NFL",
       "logoUrl": "https://images.seeklogo.com/logo-png/16/2/nfl-logo-png_seeklogo-168592.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/buffalo-nfl.png",
+      "team1Logo": null,
       "team2Logo": null,
       "canales": [
         {
-          "name": "ESPN 3",
+          "name": "ESPN 2",
           "options": [
             {
               "name": "Opción 1",
-              "iframe": "https://tvlibre.st/html/fl/?get=RVNQTjM"
+              "iframe": "https://tvlibre.st/html/fl/?get=RVNQTjJfQXJn"
             },
             {
               "name": "Opción 2",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=espn3"
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=espn2"
             },
             {
               "name": "Opción 3",
-              "iframe": "https://la18hd.su/vivo/canales.php?stream=espn3"
+              "iframe": "https://la18hd.su/vivo/canales.php?stream=espn2"
             },
             {
               "name": "Opción 4",
-              "iframe": "https://streamxhd1.com/live1.php?stream=espn3"
+              "iframe": "https://streamxhd1.com/live1.php?stream=espn2"
             },
             {
               "name": "Opción 5",
-              "iframe": "https://welivesportz.cfd/embed/espn3col.php"
+              "iframe": "https://welivesportz.cfd/embed/espn2col.php"
             },
             {
-              "name": "Opción 6 (Extensión)",
-              "iframe": "https://bestleague.day/tok.html?get=RVNQTjM"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 378116808,
-      "evento": "Liga MX (Final 2/2): Guadalajara vs. Cruz Azul",
-      "fecha": "2026-12-13 23:07:00",
-      "competencia": "Liga MX",
-      "logoUrl": "https://angulismo-pics.pages.dev/mx.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/chivas-de-guadalajara.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/cruz-azul.png",
-      "canales": [
-        {
-          "name": "Amazon",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=amazon1"
-            }
-          ]
-        },
-        {
-          "name": "Telemundo",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=telemundo"
+              "name": "Opción 6 (Ads)",
+              "iframe": "https://welivesportz.cfd/futbol/espn2arg.php"
             },
             {
-              "name": "Opción 2 (Ads)",
-              "iframe": "https://welivesportz.cfd/futbol/telemundo.php"
+              "name": "Opción 7 (Extensión)",
+              "iframe": "https://bestleague.day/tok.html?get=RVNQTjJfQXJn"
             }
           ]
         }
