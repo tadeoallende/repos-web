@@ -1,9 +1,103 @@
 {
   "events": [
     {
-      "id": 178150723,
-      "evento": "Saudi Pro League: Al-Fayha vs. Al Nassr",
-      "fecha": "2026-12-16 13:00:00",
+      "id": 819849921,
+      "evento": "Copa Libertadores y Sudamericana 2027: Sorteo",
+      "fecha": "2026-12-17 12:00:00",
+      "competencia": "Copa Libertadores",
+      "logoUrl": "https://bestleague.world/jr/76.png",
+      "team1Logo": null,
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "DSports",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=dsports"
+            },
+            {
+              "name": "Opción 2",
+              "iframe": "https://streamtp99a.sbs/return/drm-dsports-fullHD-recomendado.html"
+            },
+            {
+              "name": "Opción 3 (Ads)",
+              "iframe": "https://welivesportz.cfd/futbol/directvarg.php"
+            }
+          ]
+        },
+        {
+          "name": "ESPN",
+          "options": [
+            {
+              "name": "Opción 1 (FL)",
+              "iframe": "https://tvlibre.st/html/fl/?get=RVNQTjJIRA"
+            },
+            {
+              "name": "Opción 2",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=espn"
+            },
+            {
+              "name": "Opción 3",
+              "iframe": "https://la18hd.su/vivo/canales.php?stream=espn"
+            },
+            {
+              "name": "Opción 4",
+              "iframe": "https://streamxhd1.com/live1.php?stream=espn"
+            },
+            {
+              "name": "Opción 5",
+              "iframe": "https://welivesportz.cfd/embed/espn1col.php"
+            },
+            {
+              "name": "Opción 6 (Ads)",
+              "iframe": "https://welivesportz.cfd/futbol/espn1arg.php"
+            },
+            {
+              "name": "Opción 7 (Extensión)",
+              "iframe": "https://bestleague.day/tok.html?get=RVNQTjJIRA"
+            }
+          ]
+        },
+        {
+          "name": "TNT Sports",
+          "options": [
+            {
+              "name": "Opción 1 (FL)",
+              "iframe": "https://tvlibre.st/html/fl/?get=VE5UX1Nwb3J0c19IRA"
+            },
+            {
+              "name": "Opción 2",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=tntsports"
+            },
+            {
+              "name": "Opción 3",
+              "iframe": "https://streamxhd1.com/live1.php?stream=tntsports"
+            },
+            {
+              "name": "Opción 4",
+              "iframe": "https://la18hd.su/vivo/canales.php?stream=tntsports"
+            },
+            {
+              "name": "Opción 5",
+              "iframe": "https://welivesportz.cfd/embed/tntsportarg.php"
+            },
+            {
+              "name": "Opción 6 (Ads)",
+              "iframe": "https://welivesportz.cfd/futbol/tntsportarg.php"
+            },
+            {
+              "name": "Opción 7 (Extensión)",
+              "iframe": "https://bestleague.day/tok.html?get=VE5UX1Nwb3J0c19IRA"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 852674762,
+      "evento": "Saudi Pro League: Al Hilal vs. Abha",
+      "fecha": "2026-12-17 13:00:00",
       "competencia": "Liga Saudí",
       "logoUrl": "https://angulismo-pics.pages.dev/fut.png",
       "team1Logo": null,
@@ -29,33 +123,138 @@
       ]
     },
     {
-      "id": 677450335,
-      "evento": "Copa Intercontinental de la FIFA (Final): PSG vs. Mamelodi Sundowns",
-      "fecha": "2026-12-16 13:00:00",
-      "competencia": "Mundial 2026",
-      "logoUrl": "https://angulismo-pics.pages.dev/fut.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/psg.png",
-      "team2Logo": null,
+      "id": 198570549,
+      "evento": "Copa del Rey: Cádiz vs. Sporting Gijón",
+      "fecha": "2026-12-17 15:00:00",
+      "competencia": "LaLiga",
+      "logoUrl": "https://angulismo-pics.pages.dev/es.png",
+      "team1Logo": null,
+      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/sporting-gijon.png",
       "canales": [
         {
-          "name": "TUDN MX",
+          "name": "Disney+",
           "options": [
             {
               "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=tudnmx"
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney2"
             }
           ]
         }
       ]
     },
     {
-      "id": 727627912,
-      "evento": "Tenis: Daniel Vallejo (PAR) vs. Román Burruchaga (ARG) | Octavos de final",
-      "fecha": "2026-12-16 13:00:00",
-      "competencia": "ATP WTA",
-      "logoUrl": "https://images.seeklogo.com/logo-png/24/1/tenis-logo-png_seeklogo-240691.png",
+      "id": 205106049,
+      "evento": "Copa del Rey: FC Andorra vs. Tenerife",
+      "fecha": "2026-12-17 15:00:00",
+      "competencia": "LaLiga",
+      "logoUrl": "https://angulismo-pics.pages.dev/es.png",
+      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/andorra.png",
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 727049793,
+      "evento": "Copa de Portugal: União de Leiria vs. Porto",
+      "fecha": "2026-12-17 16:00:00",
+      "competencia": "Primeira Liga",
+      "logoUrl": "https://angulismo-pics.pages.dev/pt.png",
+      "team1Logo": null,
+      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/fc-porto.png",
+      "canales": [
+        {
+          "name": "FOX Sports",
+          "options": [
+            {
+              "name": "Opción 1 (FL)",
+              "iframe": "https://tvlibre.st/html/fl/?get=Rm94U3BvcnRzMkhE"
+            },
+            {
+              "name": "Opción 2",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=fox2ar"
+            },
+            {
+              "name": "Opción 3",
+              "iframe": "https://la18hd.su/vivo/canales.php?stream=foxsports2"
+            },
+            {
+              "name": "Opción 4 (Ads)",
+              "iframe": "https://welivesportz.cfd/futbol/foxsp1arg.php"
+            },
+            {
+              "name": "Opción 5 (Extensión)",
+              "iframe": "https://bestleague.day/tok.html?get=Rm94U3BvcnRzMkhE"
+            }
+          ]
+        },
+        {
+          "name": "WIN Sports+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=winplus"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 794202262,
+      "evento": "UEFA Conference League: Gent vs. Brann",
+      "fecha": "2026-12-17 17:00:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
       "team1Logo": null,
       "team2Logo": null,
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney17"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 686751888,
+      "evento": "UEFA Conference League: Twente vs. Kairat",
+      "fecha": "2026-12-17 17:00:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
+      "team1Logo": null,
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney14"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 769191053,
+      "evento": "UEFA Conference League: Panathinaikos vs. Brighton & Hove Albion",
+      "fecha": "2026-12-17 17:00:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
+      "team1Logo": null,
+      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/brighton.png",
       "canales": [
         {
           "name": "ESPN 3",
@@ -89,36 +288,32 @@
       ]
     },
     {
-      "id": 460456902,
-      "evento": "Copa de Holanda: GVVV vs. Feyenoord",
-      "fecha": "2026-12-16 14:45:00",
-      "competencia": "Eredivisie",
-      "logoUrl": "https://angulismo-pics.pages.dev/fut.png",
+      "id": 939549767,
+      "evento": "UEFA Conference League: Paphos vs. Hearts",
+      "fecha": "2026-12-17 17:00:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
       "team1Logo": null,
       "team2Logo": null,
       "canales": [
         {
-          "name": "DSports",
+          "name": "Disney+",
           "options": [
             {
               "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=dsports2"
-            },
-            {
-              "name": "Opción 2 (Ads)",
-              "iframe": "https://welivesportz.cfd/futbol/directvarg.php"
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney19"
             }
           ]
         }
       ]
     },
     {
-      "id": 869261227,
-      "evento": "Copa del Rey: CD Castellon vs. Albacete",
-      "fecha": "2026-12-16 15:00:00",
-      "competencia": "LaLiga",
-      "logoUrl": "https://angulismo-pics.pages.dev/es.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/castellon-es.png",
+      "id": 979879345,
+      "evento": "UEFA Conference League: Nordsjælland vs. KuPS",
+      "fecha": "2026-12-17 17:00:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
+      "team1Logo": null,
       "team2Logo": null,
       "canales": [
         {
@@ -126,200 +321,160 @@
           "options": [
             {
               "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney3"
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney20"
             }
           ]
         }
       ]
     },
     {
-      "id": 655395412,
-      "evento": "Copa del Rey: Girona vs. Deportivo Alavés",
-      "fecha": "2026-12-16 15:00:00",
-      "competencia": "LaLiga",
-      "logoUrl": "https://angulismo-pics.pages.dev/es.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/girona-es.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/alaves.png",
-      "canales": [
-        {
-          "name": "Disney+",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney2"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 408849309,
-      "evento": "Copa del Rey: Reddis vs. Real Sociedad",
-      "fecha": "2026-12-16 15:00:00",
-      "competencia": "LaLiga",
-      "logoUrl": "https://angulismo-pics.pages.dev/es.png",
-      "team1Logo": null,
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/real-sociedad.png",
-      "canales": [
-        {
-          "name": "Disney+",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney1"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 675176512,
-      "evento": "Copa de Portugal: Marítimo vs. Lusitania FC Lourosa",
-      "fecha": "2026-12-16 15:00:00",
-      "competencia": "Primeira Liga",
-      "logoUrl": "https://angulismo-pics.pages.dev/pt.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/maritimo.png",
+      "id": 153055063,
+      "evento": "UEFA Conference League: Monaco vs. Lincoln Red Imps",
+      "fecha": "2026-12-17 17:00:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
+      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/monaco.png",
       "team2Logo": null,
       "canales": [
         {
-          "name": "FOX Sports",
+          "name": "Disney+",
           "options": [
             {
-              "name": "Opción 1 (FL)",
-              "iframe": "https://tvlibre.st/html/fl/?get=Rm94U3BvcnRzMkhE"
-            },
-            {
-              "name": "Opción 2",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=fox2ar"
-            },
-            {
-              "name": "Opción 3",
-              "iframe": "https://la18hd.su/vivo/canales.php?stream=foxsports2"
-            },
-            {
-              "name": "Opción 4 (Ads)",
-              "iframe": "https://welivesportz.cfd/futbol/foxsp1arg.php"
-            },
-            {
-              "name": "Opción 5 (Extensión)",
-              "iframe": "https://bestleague.day/tok.html?get=Rm94U3BvcnRzMkhE"
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney8"
             }
           ]
         }
       ]
     },
     {
-      "id": 414235906,
-      "evento": "EFL Carabao Cup: Crystal Palace vs. Sunderland",
-      "fecha": "2026-12-16 16:30:00",
-      "competencia": "EFL Cup",
-      "logoUrl": "https://angulismo-pics.pages.dev/en.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/crystal-palace.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/sunderland.png",
-      "canales": [
-        {
-          "name": "ESPN 5",
-          "options": [
-            {
-              "name": "Opción 1 (FL)",
-              "iframe": "https://tvlibre.st/html/fl/?get=RVNQTjQ="
-            },
-            {
-              "name": "Opción 2",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=espn5"
-            },
-            {
-              "name": "Opción 3",
-              "iframe": "https://la18hd.su/vivo/canales.php?stream=espn5"
-            },
-            {
-              "name": "Opción 4",
-              "iframe": "https://streamxhd1.com/live1.php?stream=espn5"
-            },
-            {
-              "name": "Opción 5",
-              "iframe": "https://welivesportz.cfd/embed/espn5col.php"
-            },
-            {
-              "name": "Opción 6 (Extensión)",
-              "iframe": "https://bestleague.day/tok.html?get=RVNQTjQ="
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 681376306,
-      "evento": "EFL Carabao Cup: Liverpool vs. AFC Bournemouth",
-      "fecha": "2026-12-16 17:00:00",
-      "competencia": "EFL Cup",
-      "logoUrl": "https://angulismo-pics.pages.dev/en.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/liverpool.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/bournemouth.png",
-      "canales": [
-        {
-          "name": "ESPN",
-          "options": [
-            {
-              "name": "Opción 1 (FL)",
-              "iframe": "https://tvlibre.st/html/fl/?get=RVNQTjJIRA"
-            },
-            {
-              "name": "Opción 2",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=espn"
-            },
-            {
-              "name": "Opción 3",
-              "iframe": "https://la18hd.su/vivo/canales.php?stream=espn"
-            },
-            {
-              "name": "Opción 4",
-              "iframe": "https://streamxhd1.com/live1.php?stream=espn"
-            },
-            {
-              "name": "Opción 5",
-              "iframe": "https://welivesportz.cfd/embed/espn1col.php"
-            },
-            {
-              "name": "Opción 6 (Ads)",
-              "iframe": "https://welivesportz.cfd/futbol/espn1arg.php"
-            },
-            {
-              "name": "Opción 7 (Extensión)",
-              "iframe": "https://bestleague.day/tok.html?get=RVNQTjJIRA"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 222627714,
-      "evento": "Copa del Rey: Sant Andreu vs. Valencia",
-      "fecha": "2026-12-16 17:00:00",
-      "competencia": "LaLiga",
-      "logoUrl": "https://angulismo-pics.pages.dev/es.png",
+      "id": 776370052,
+      "evento": "UEFA Conference League: Midtjylland vs. Hajduk Split",
+      "fecha": "2026-12-17 17:00:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
       "team1Logo": null,
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/valencia-cf.png",
+      "team2Logo": null,
       "canales": [
         {
           "name": "Disney+",
           "options": [
             {
               "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney9"
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney15"
             }
           ]
         }
       ]
     },
     {
-      "id": 691025911,
-      "evento": "Copa del Rey: Rayo Majadahonda vs. Osasuna",
-      "fecha": "2026-12-16 17:00:00",
-      "competencia": "LaLiga",
-      "logoUrl": "https://angulismo-pics.pages.dev/es.png",
+      "id": 450390795,
+      "evento": "UEFA Conference League: Lugano vs. Sint-Truiden",
+      "fecha": "2026-12-17 17:00:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
       "team1Logo": null,
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/osasuna.png",
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 299450968,
+      "evento": "UEFA Conference League: Kauno Žalgiris vs. Freiburg",
+      "fecha": "2026-12-17 17:00:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
+      "team1Logo": null,
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney13"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 181883375,
+      "evento": "UEFA Conference League: Jablonec vs. Iberia 1999",
+      "fecha": "2026-12-17 17:00:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
+      "team1Logo": null,
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney23"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 401480006,
+      "evento": "UEFA Conference League: Inter Club d'Escaldes vs. AGF",
+      "fecha": "2026-12-17 17:00:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
+      "team1Logo": null,
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney24"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 772157072,
+      "evento": "UEFA Conference League: CSKA Sofia vs. Thun",
+      "fecha": "2026-12-17 17:00:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
+      "team1Logo": null,
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney21"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 267469934,
+      "evento": "UEFA Conference League: Crvena Zvezda vs. Trabzonspor",
+      "fecha": "2026-12-17 17:00:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
+      "team1Logo": null,
+      "team2Logo": null,
       "canales": [
         {
           "name": "Disney+",
@@ -333,11 +488,11 @@
       ]
     },
     {
-      "id": 979591970,
-      "evento": "Copa del Rey: Mirandés vs. Deportivo La Coruña",
-      "fecha": "2026-12-16 17:00:00",
-      "competencia": "LaLiga",
-      "logoUrl": "https://angulismo-pics.pages.dev/es.png",
+      "id": 550268696,
+      "evento": "UEFA Conference League: Sporting Braga vs. Egnatia Rrogozhinë",
+      "fecha": "2026-12-17 17:00:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
       "team1Logo": null,
       "team2Logo": null,
       "canales": [
@@ -346,20 +501,60 @@
           "options": [
             {
               "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney10"
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney12"
             }
           ]
         }
       ]
     },
     {
-      "id": 713730496,
-      "evento": "Copa del Rey: Arosa vs. Atlético Madrid",
-      "fecha": "2026-12-16 17:00:00",
-      "competencia": "LaLiga",
-      "logoUrl": "https://angulismo-pics.pages.dev/es.png",
+      "id": 821476204,
+      "evento": "UEFA Conference League: Borac Banja Luka vs. Riga",
+      "fecha": "2026-12-17 17:00:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
       "team1Logo": null,
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/atletico-de-madrid.png",
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney22"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 700927296,
+      "evento": "UEFA Conference League: Atalanta vs. Mjällby",
+      "fecha": "2026-12-17 17:00:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
+      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/atalanta.png",
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 989289903,
+      "evento": "UEFA Conference League: Ajax vs. Getafe",
+      "fecha": "2026-12-17 17:00:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
+      "team1Logo": null,
+      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/getafe-cf.png",
       "canales": [
         {
           "name": "Disney+",
@@ -369,102 +564,37 @@
               "iframe": "https://streamtp99a.sbs/global1.php?stream=disney5"
             }
           ]
-        },
-        {
-          "name": "ESPN 2",
-          "options": [
-            {
-              "name": "Opción 1 (FL)",
-              "iframe": "https://tvlibre.st/html/fl/?get=RVNQTjJfQXJn"
-            },
-            {
-              "name": "Opción 2",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=espn2"
-            },
-            {
-              "name": "Opción 3",
-              "iframe": "https://la18hd.su/vivo/canales.php?stream=espn2"
-            },
-            {
-              "name": "Opción 4",
-              "iframe": "https://streamxhd1.com/live1.php?stream=espn2"
-            },
-            {
-              "name": "Opción 5",
-              "iframe": "https://welivesportz.cfd/embed/espn2col.php"
-            },
-            {
-              "name": "Opción 6 (Ads)",
-              "iframe": "https://welivesportz.cfd/futbol/espn2arg.php"
-            },
-            {
-              "name": "Opción 7 (Extensión)",
-              "iframe": "https://bestleague.day/tok.html?get=RVNQTjJfQXJn"
-            }
-          ]
         }
       ]
     },
     {
-      "id": 397147228,
-      "evento": "Copa de Italia: Napoli vs. Fiorentina",
-      "fecha": "2026-12-16 17:00:00",
-      "competencia": "Serie A",
-      "logoUrl": "https://angulismo-pics.pages.dev/ital.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/napoli.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/fiorentina.png",
-      "canales": [
-        {
-          "name": "DSports",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=dsports"
-            },
-            {
-              "name": "Opción 2",
-              "iframe": "https://streamtp99a.sbs/return/drm-dsports-fullHD-recomendado.html"
-            },
-            {
-              "name": "Opción 3 (Ads)",
-              "iframe": "https://welivesportz.cfd/futbol/directvarg.php"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 141427192,
-      "evento": "Copa de Holanda: PSV vs. Vitesse",
-      "fecha": "2026-12-16 17:00:00",
-      "competencia": "Eredivisie",
-      "logoUrl": "https://angulismo-pics.pages.dev/fut.png",
+      "id": 357960678,
+      "evento": "UEFA Conference League: CSU Craiova vs. København",
+      "fecha": "2026-12-17 17:00:00",
+      "competencia": "UEFA Conference League",
+      "logoUrl": "https://img.uefa.com/imgml/uefacom/uefaeuropaconferenceleague/2024/logos/logo_light.png",
       "team1Logo": null,
       "team2Logo": null,
       "canales": [
         {
-          "name": "DSports",
+          "name": "Disney+",
           "options": [
             {
               "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=dsports2"
-            },
-            {
-              "name": "Opción 2 (Ads)",
-              "iframe": "https://welivesportz.cfd/futbol/directvarg.php"
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney16"
             }
           ]
         }
       ]
     },
     {
-      "id": 822360812,
-      "evento": "UEFA Women's Champions League: Roma (F) vs. Real Madrid (F)",
-      "fecha": "2026-12-16 17:00:00",
-      "competencia": "UEFA Women's Champions League",
-      "logoUrl": "https://img.agenda18.com/uploads/uefa_mujeres_champiuons_d04430ebba.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/as-roma.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/real-madrid.png",
+      "id": 669650495,
+      "evento": "EFL Carabao Cup: Fleetwood Town vs. Everton",
+      "fecha": "2026-12-17 17:00:00",
+      "competencia": "EFL Cup",
+      "logoUrl": "https://angulismo-pics.pages.dev/en.png",
+      "team1Logo": null,
+      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/everton.png",
       "canales": [
         {
           "name": "ESPN 4",
@@ -498,13 +628,90 @@
       ]
     },
     {
-      "id": 125874452,
-      "evento": "Copa de Portugal: Sporting CP vs. Atlético CP",
-      "fecha": "2026-12-16 17:45:00",
+      "id": 740845715,
+      "evento": "Copa del Rey: Granada vs. Athletic Club",
+      "fecha": "2026-12-17 17:00:00",
+      "competencia": "LaLiga",
+      "logoUrl": "https://angulismo-pics.pages.dev/es.png",
+      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/granada.png",
+      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/athletic-club.png",
+      "canales": [
+        {
+          "name": "Disney+",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney10"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 303792881,
+      "evento": "Copa del Rey: Real Ávila vs. Real Madrid",
+      "fecha": "2026-12-17 17:00:00",
+      "competencia": "LaLiga",
+      "logoUrl": "https://angulismo-pics.pages.dev/es.png",
+      "team1Logo": null,
+      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/real-madrid.png",
+      "canales": [
+        {
+          "name": "ESPN",
+          "options": [
+            {
+              "name": "Opción 1 (FL)",
+              "iframe": "https://tvlibre.st/html/fl/?get=RVNQTjJIRA"
+            },
+            {
+              "name": "Opción 2",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=espn"
+            },
+            {
+              "name": "Opción 3",
+              "iframe": "https://la18hd.su/vivo/canales.php?stream=espn"
+            },
+            {
+              "name": "Opción 4",
+              "iframe": "https://streamxhd1.com/live1.php?stream=espn"
+            },
+            {
+              "name": "Opción 5",
+              "iframe": "https://welivesportz.cfd/embed/espn1col.php"
+            },
+            {
+              "name": "Opción 6 (Ads)",
+              "iframe": "https://welivesportz.cfd/futbol/espn1arg.php"
+            },
+            {
+              "name": "Opción 7 (Extensión)",
+              "iframe": "https://bestleague.day/tok.html?get=RVNQTjJIRA"
+            }
+          ]
+        },
+        {
+          "name": "ESPN Deportes",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=espndeportes"
+            },
+            {
+              "name": "Opción 2 (Ads)",
+              "iframe": "https://welivesportz.cfd/futbol/espndeportes.php"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 466496265,
+      "evento": "Copa de Portugal: Benfica vs. Tondela",
+      "fecha": "2026-12-17 17:45:00",
       "competencia": "Primeira Liga",
       "logoUrl": "https://angulismo-pics.pages.dev/pt.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/sporting-cp.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/sporting-cp.png",
+      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/benfica.png",
+      "team2Logo": null,
       "canales": [
         {
           "name": "FOX Sports",
@@ -540,159 +747,111 @@
           ]
         },
         {
-          "name": "WIN Sports+",
+          "name": "WIN Sports",
           "options": [
             {
               "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=winplus"
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=winsports"
             }
           ]
         }
       ]
     },
     {
-      "id": 223501749,
-      "evento": "NBA: Washington Wizards vs. Boston Celtics",
-      "fecha": "2026-12-16 21:00:00",
+      "id": 365891409,
+      "evento": "NBA: Portland Trail Blazers vs. Indiana Pacers",
+      "fecha": "2026-12-17 21:00:00",
       "competencia": "NBA",
       "logoUrl": "https://angulismo-pics.pages.dev/nba.png",
       "team1Logo": null,
       "team2Logo": null,
       "canales": [
         {
-          "name": "ESPN 2",
+          "name": "NBA",
           "options": [
             {
-              "name": "Opción 1 (FL)",
-              "iframe": "https://tvlibre.st/html/fl/?get=RVNQTjJfQXJn"
-            },
-            {
-              "name": "Opción 2",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=espn2"
-            },
-            {
-              "name": "Opción 3",
-              "iframe": "https://la18hd.su/vivo/canales.php?stream=espn2"
-            },
-            {
-              "name": "Opción 4",
-              "iframe": "https://streamxhd1.com/live1.php?stream=espn2"
-            },
-            {
-              "name": "Opción 5",
-              "iframe": "https://welivesportz.cfd/embed/espn2col.php"
-            },
-            {
-              "name": "Opción 6 (Ads)",
-              "iframe": "https://welivesportz.cfd/futbol/espn2arg.php"
-            },
-            {
-              "name": "Opción 7 (Extensión)",
-              "iframe": "https://bestleague.day/tok.html?get=RVNQTjJfQXJn"
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=nba2"
             }
           ]
         }
       ]
     },
     {
-      "id": 772118477,
-      "evento": "NHL: New York Rangers vs. Philadelphia Flyers",
-      "fecha": "2026-12-16 21:30:00",
-      "competencia": "Eventos",
-      "logoUrl": "https://angulismo-pics.pages.dev/fut.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/rangers-ch.png",
+      "id": 224545180,
+      "evento": "NBA: Dallas Mavericks vs. Philadelphia 76ers",
+      "fecha": "2026-12-17 21:00:00",
+      "competencia": "NBA",
+      "logoUrl": "https://angulismo-pics.pages.dev/nba.png",
+      "team1Logo": null,
       "team2Logo": null,
       "canales": [
         {
-          "name": "ESPN 4",
+          "name": "NBA",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=nba1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 733043583,
+      "evento": "NHL: Toronto Maple Leafs vs. New Jersey Devils",
+      "fecha": "2026-12-17 21:30:00",
+      "competencia": "Eventos",
+      "logoUrl": "https://angulismo-pics.pages.dev/fut.png",
+      "team1Logo": null,
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "ESPN 3",
           "options": [
             {
               "name": "Opción 1 (FL)",
-              "iframe": "https://tvlibre.st/html/fl/?get=RVNQTkhE"
+              "iframe": "https://tvlibre.st/html/fl/?get=RVNQTjM"
             },
             {
               "name": "Opción 2",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=espn4"
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=espn3"
             },
             {
               "name": "Opción 3",
-              "iframe": "https://la18hd.su/vivo/canales.php?stream=espn4"
+              "iframe": "https://la18hd.su/vivo/canales.php?stream=espn3"
             },
             {
               "name": "Opción 4",
-              "iframe": "https://streamxhd1.com/live1.php?stream=espn4"
+              "iframe": "https://streamxhd1.com/live1.php?stream=espn3"
             },
             {
               "name": "Opción 5",
-              "iframe": "https://welivesportz.cfd/embed/espn4col.php"
+              "iframe": "https://welivesportz.cfd/embed/espn3col.php"
             },
             {
               "name": "Opción 6 (Extensión)",
-              "iframe": "https://bestleague.day/tok.html?get=RVNQTkhE"
+              "iframe": "https://bestleague.day/tok.html?get=RVNQTjM"
             }
           ]
         }
       ]
     },
     {
-      "id": 549519935,
-      "evento": "Liga BetPlay (Final 2/2): Atlético Bucaramanga vs. Santa Fe",
-      "fecha": "2026-12-16 21:30:00",
-      "competencia": "Liga BetPlay",
-      "logoUrl": "https://angulismo-pics.pages.dev/col.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/atletico-bucaramanga.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/union-santa-fe.png",
-      "canales": [
-        {
-          "name": "WIN Sports+",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=winplus"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 730430390,
-      "evento": "NBA: Los Angeles Lakers vs. Minnesota Timberwolves",
-      "fecha": "2026-12-16 23:30:00",
+      "id": 565052712,
+      "evento": "NBA: Atlanta Hawks vs. Denver Nuggets",
+      "fecha": "2026-12-17 23:00:00",
       "competencia": "NBA",
       "logoUrl": "https://angulismo-pics.pages.dev/nba.png",
       "team1Logo": null,
       "team2Logo": null,
       "canales": [
         {
-          "name": "ESPN 2",
+          "name": "NBA",
           "options": [
             {
-              "name": "Opción 1 (FL)",
-              "iframe": "https://tvlibre.st/html/fl/?get=RVNQTjJfQXJn"
-            },
-            {
-              "name": "Opción 2",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=espn2"
-            },
-            {
-              "name": "Opción 3",
-              "iframe": "https://la18hd.su/vivo/canales.php?stream=espn2"
-            },
-            {
-              "name": "Opción 4",
-              "iframe": "https://streamxhd1.com/live1.php?stream=espn2"
-            },
-            {
-              "name": "Opción 5",
-              "iframe": "https://welivesportz.cfd/embed/espn2col.php"
-            },
-            {
-              "name": "Opción 6 (Ads)",
-              "iframe": "https://welivesportz.cfd/futbol/espn2arg.php"
-            },
-            {
-              "name": "Opción 7 (Extensión)",
-              "iframe": "https://bestleague.day/tok.html?get=RVNQTjJfQXJn"
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=nba3"
             }
           ]
         }
