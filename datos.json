@@ -1,207 +1,13 @@
 {
   "events": [
     {
-      "id": 819060805,
-      "evento": "Super Lig: Trabzonspor vs. Kocaelispor",
-      "fecha": "2026-12-21 14:00:00",
-      "competencia": "Süper Lig (Turquía)",
-      "logoUrl": "https://angulismo-pics.pages.dev/fut.png",
-      "team1Logo": null,
-      "team2Logo": null,
-      "canales": [
-        {
-          "name": "ESPN 5",
-          "options": [
-            {
-              "name": "Opción 1 (FL)",
-              "iframe": "https://tvlibre.st/html/fl/?get=RVNQTjQ="
-            },
-            {
-              "name": "Opción 2",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=espn5"
-            },
-            {
-              "name": "Opción 3",
-              "iframe": "https://la18tv.su/vivo/canales.php?stream=espn5"
-            },
-            {
-              "name": "Opción 4",
-              "iframe": "https://streamxhd1.com/live1.php?stream=espn5"
-            },
-            {
-              "name": "Opción 5",
-              "iframe": "https://welivesportz.cfd/embed/espn5col.php"
-            },
-            {
-              "name": "Opción 6 (Extensión)",
-              "iframe": "https://bestleague.day/tok.html?get=RVNQTjQ="
-            }
-          ]
-        },
-        {
-          "name": "FOX Sports",
-          "options": [
-            {
-              "name": "Opción 1 (FL)",
-              "iframe": "https://tvlibre.st/html/fl/?get=Rm94U3BvcnRz"
-            },
-            {
-              "name": "Opción 2",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=fox1ar"
-            },
-            {
-              "name": "Opción 3",
-              "iframe": "https://la18tv.su/vivo/canales.php?stream=foxsports"
-            },
-            {
-              "name": "Opción 4",
-              "iframe": "https://streamxhd1.com/live1.php?stream=fox1ar"
-            },
-            {
-              "name": "Opción 5",
-              "iframe": "https://welivesportz.cfd/embed/foxsp1arg.php"
-            },
-            {
-              "name": "Opción 6 (Ads)",
-              "iframe": "https://welivesportz.cfd/futbol/foxsp1arg.php"
-            },
-            {
-              "name": "Opción 7 (Extensión)",
-              "iframe": "https://bestleague.day/tok.html?get=Rm94U3BvcnRz"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 475824843,
-      "evento": "Saudi Pro League: Al Ittihad vs. Al Shabab",
-      "fecha": "2026-12-21 14:00:00",
-      "competencia": "Liga Saudí",
-      "logoUrl": "https://angulismo-pics.pages.dev/fut.png",
-      "team1Logo": null,
-      "team2Logo": null,
-      "canales": [
-        {
-          "name": "FOX Deportes",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/jwplayer1.php?stream=foxdeportes"
-            },
-            {
-              "name": "Opción 2 (Ads)",
-              "iframe": "https://welivesportz.cfd/futbol/foxdeportes.php"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 652824037,
-      "evento": "Primeira Liga: Rio Ave vs. Benfica",
-      "fecha": "2026-12-21 15:45:00",
-      "competencia": "Primeira Liga",
-      "logoUrl": "https://angulismo-pics.pages.dev/pt.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/rio-ave.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/benfica.png",
-      "canales": [
-        {
-          "name": "DSports",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=dsports2"
-            },
-            {
-              "name": "Opción 2 (Ads)",
-              "iframe": "https://welivesportz.cfd/futbol/directvarg.php"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 500498117,
-      "evento": "LaLiga 2: Celta de Vigo II vs. Eldense",
-      "fecha": "2026-12-21 16:30:00",
-      "competencia": "LaLiga",
-      "logoUrl": "https://angulismo-pics.pages.dev/es.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/celta-de-vigo.png",
-      "team2Logo": null,
-      "canales": [
-        {
-          "name": "LaLigaTV Hypermotion",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=hyper1"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 799901584,
-      "evento": "Premier League: Chelsea vs. Aston Villa",
-      "fecha": "2026-12-21 17:00:00",
-      "competencia": "Premier League",
-      "logoUrl": "https://angulismo-pics.pages.dev/en.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/chelsea.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/aston-villa.png",
-      "canales": [
-        {
-          "name": "Disney+",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=disney1"
-            }
-          ]
-        },
-        {
-          "name": "ESPN",
-          "options": [
-            {
-              "name": "Opción 1 (FL)",
-              "iframe": "https://tvlibre.st/html/fl/?get=RVNQTjJIRA"
-            },
-            {
-              "name": "Opción 2",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=espn"
-            },
-            {
-              "name": "Opción 3",
-              "iframe": "https://la18tv.su/vivo/canales.php?stream=espn"
-            },
-            {
-              "name": "Opción 4",
-              "iframe": "https://streamxhd1.com/live1.php?stream=espn"
-            },
-            {
-              "name": "Opción 5",
-              "iframe": "https://welivesportz.cfd/embed/espn1col.php"
-            },
-            {
-              "name": "Opción 6 (Ads)",
-              "iframe": "https://welivesportz.cfd/futbol/espn1arg.php"
-            },
-            {
-              "name": "Opción 7 (Extensión)",
-              "iframe": "https://bestleague.day/tok.html?get=RVNQTjJIRA"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 208014061,
-      "evento": "LaLiga: Athletic Club vs. Real Betis",
-      "fecha": "2026-12-21 17:00:00",
-      "competencia": "LaLiga",
-      "logoUrl": "https://angulismo-pics.pages.dev/es.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/athletic-club.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/real-betis.png",
+      "id": 732962328,
+      "evento": "Supercopa de Italia: Inter vs. Lazio",
+      "fecha": "2026-12-22 17:00:00",
+      "competencia": "Serie A",
+      "logoUrl": "https://angulismo-pics.pages.dev/ital.png",
+      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/inter-miami.png",
+      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/lazio.png",
       "canales": [
         {
           "name": "DSports",
@@ -223,13 +29,13 @@
       ]
     },
     {
-      "id": 364947472,
-      "evento": "Primeira Liga: Famalicão vs. Porto",
-      "fecha": "2026-12-21 17:45:00",
+      "id": 652161863,
+      "evento": "Primeira Liga: Sporting CP vs. Estoril",
+      "fecha": "2026-12-22 17:45:00",
       "competencia": "Primeira Liga",
       "logoUrl": "https://angulismo-pics.pages.dev/pt.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/famalicao.png",
-      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/fc-porto.png",
+      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/sporting-cp.png",
+      "team2Logo": "https://angulismotv.pages.dev/assets/logos/equipos/estoril.png",
       "canales": [
         {
           "name": "DSports",
@@ -247,9 +53,9 @@
       ]
     },
     {
-      "id": 722268544,
-      "evento": "NBA: Orlando Magic vs. Sacramento Kings",
-      "fecha": "2026-12-21 21:00:00",
+      "id": 359331168,
+      "evento": "NBA: Washington Wizards vs. Toronto Raptors",
+      "fecha": "2026-12-22 21:00:00",
       "competencia": "NBA",
       "logoUrl": "https://angulismo-pics.pages.dev/nba.png",
       "team1Logo": null,
@@ -260,16 +66,56 @@
           "options": [
             {
               "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=nba3"
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=nba1"
             }
           ]
         }
       ]
     },
     {
-      "id": 283370019,
-      "evento": "NBA: Cleveland Cavaliers vs. New York Knicks",
-      "fecha": "2026-12-21 21:00:00",
+      "id": 594513943,
+      "evento": "NHL: Toronto Maple Leafs vs. Detroit Red Wings",
+      "fecha": "2026-12-22 21:00:00",
+      "competencia": "Eventos",
+      "logoUrl": "https://angulismo-pics.pages.dev/fut.png",
+      "team1Logo": null,
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "ESPN 3",
+          "options": [
+            {
+              "name": "Opción 1 (FL)",
+              "iframe": "https://tvlibre.st/html/fl/?get=RVNQTjM"
+            },
+            {
+              "name": "Opción 2",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=espn3"
+            },
+            {
+              "name": "Opción 3",
+              "iframe": "https://la18tv.su/vivo/canales.php?stream=espn3"
+            },
+            {
+              "name": "Opción 4",
+              "iframe": "https://streamxhd1.com/live1.php?stream=espn3"
+            },
+            {
+              "name": "Opción 5",
+              "iframe": "https://welivesportz.cfd/embed/espn3col.php"
+            },
+            {
+              "name": "Opción 6 (Extensión)",
+              "iframe": "https://bestleague.day/tok.html?get=RVNQTjM"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 213446665,
+      "evento": "NBA: Oklahoma City Thunder vs. Detroit Pistons",
+      "fecha": "2026-12-22 22:00:00",
       "competencia": "NBA",
       "logoUrl": "https://angulismo-pics.pages.dev/nba.png",
       "team1Logo": null,
@@ -320,204 +166,93 @@
       ]
     },
     {
-      "id": 338063250,
-      "evento": "NBA: Charlotte Hornets vs. Philadelphia 76ers",
-      "fecha": "2026-12-21 21:00:00",
-      "competencia": "NBA",
-      "logoUrl": "https://angulismo-pics.pages.dev/nba.png",
+      "id": 706822123,
+      "evento": "NHL: Vegas Golden Knights vs. Anaheim Ducks",
+      "fecha": "2026-12-22 23:30:00",
+      "competencia": "Eventos",
+      "logoUrl": "https://angulismo-pics.pages.dev/fut.png",
       "team1Logo": null,
       "team2Logo": null,
       "canales": [
         {
-          "name": "NBA",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=nba1"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 604445847,
-      "evento": "NBA: Miami Heat vs. Chicago Bulls",
-      "fecha": "2026-12-21 21:30:00",
-      "competencia": "NBA",
-      "logoUrl": "https://angulismo-pics.pages.dev/nba.png",
-      "team1Logo": null,
-      "team2Logo": null,
-      "canales": [
-        {
-          "name": "NBA",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=nba5"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 866818141,
-      "evento": "NBA: Brooklyn Nets vs. Portland Trail Blazers",
-      "fecha": "2026-12-21 21:30:00",
-      "competencia": "NBA",
-      "logoUrl": "https://angulismo-pics.pages.dev/nba.png",
-      "team1Logo": null,
-      "team2Logo": null,
-      "canales": [
-        {
-          "name": "NBA",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=nba4"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 679555479,
-      "evento": "NBA: San Antonio Spurs vs. Milwaukee Bucks",
-      "fecha": "2026-12-21 22:00:00",
-      "competencia": "NBA",
-      "logoUrl": "https://angulismo-pics.pages.dev/nba.png",
-      "team1Logo": null,
-      "team2Logo": null,
-      "canales": [
-        {
-          "name": "NBA",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=nba8"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 283589177,
-      "evento": "NBA: Minnesota Timberwolves vs. Phoenix Suns",
-      "fecha": "2026-12-21 22:00:00",
-      "competencia": "NBA",
-      "logoUrl": "https://angulismo-pics.pages.dev/nba.png",
-      "team1Logo": null,
-      "team2Logo": null,
-      "canales": [
-        {
-          "name": "NBA",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=nba6"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 854505815,
-      "evento": "NBA: New Orleans Pelicans vs. Memphis Grizzlies",
-      "fecha": "2026-12-21 22:00:00",
-      "competencia": "NBA",
-      "logoUrl": "https://angulismo-pics.pages.dev/nba.png",
-      "team1Logo": null,
-      "team2Logo": null,
-      "canales": [
-        {
-          "name": "NBA",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=nba7"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 686715085,
-      "evento": "NFL: New England Patriots vs. Kansas City Chiefs",
-      "fecha": "2026-12-21 22:00:00",
-      "competencia": "NFL",
-      "logoUrl": "https://images.seeklogo.com/logo-png/16/2/nfl-logo-png_seeklogo-168592.png",
-      "team1Logo": "https://angulismotv.pages.dev/assets/logos/equipos/new-england-nfl.png",
-      "team2Logo": null,
-      "canales": [
-        {
-          "name": "ESPN 2",
+          "name": "ESPN 3",
           "options": [
             {
               "name": "Opción 1 (FL)",
-              "iframe": "https://tvlibre.st/html/fl/?get=RVNQTjJfQXJn"
+              "iframe": "https://tvlibre.st/html/fl/?get=RVNQTjM"
             },
             {
               "name": "Opción 2",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=espn2"
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=espn3"
             },
             {
               "name": "Opción 3",
-              "iframe": "https://la18tv.su/vivo/canales.php?stream=espn2"
+              "iframe": "https://la18tv.su/vivo/canales.php?stream=espn3"
             },
             {
               "name": "Opción 4",
-              "iframe": "https://streamxhd1.com/live1.php?stream=espn2"
+              "iframe": "https://streamxhd1.com/live1.php?stream=espn3"
             },
             {
               "name": "Opción 5",
-              "iframe": "https://welivesportz.cfd/embed/espn2col.php"
+              "iframe": "https://welivesportz.cfd/embed/espn3col.php"
+            },
+            {
+              "name": "Opción 6 (Extensión)",
+              "iframe": "https://bestleague.day/tok.html?get=RVNQTjM"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 144047144,
+      "evento": "NBA: Golden State Warriors vs. Dallas Mavericks",
+      "fecha": "2026-12-23 00:30:00",
+      "competencia": "NBA",
+      "logoUrl": "https://angulismo-pics.pages.dev/nba.png",
+      "team1Logo": null,
+      "team2Logo": null,
+      "canales": [
+        {
+          "name": "NBA",
+          "options": [
+            {
+              "name": "Opción 1",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=nba3"
+            }
+          ]
+        },
+        {
+          "name": "TNT Sports",
+          "options": [
+            {
+              "name": "Opción 1 (FL)",
+              "iframe": "https://tvlibre.st/html/fl/?get=VE5UX1Nwb3J0c19IRA"
+            },
+            {
+              "name": "Opción 2",
+              "iframe": "https://streamtp99a.sbs/global1.php?stream=tntsports"
+            },
+            {
+              "name": "Opción 3",
+              "iframe": "https://streamxhd1.com/live1.php?stream=tntsports"
+            },
+            {
+              "name": "Opción 4",
+              "iframe": "https://la18tv.su/vivo/canales.php?stream=tntsports"
+            },
+            {
+              "name": "Opción 5",
+              "iframe": "https://welivesportz.cfd/embed/tntsportarg.php"
             },
             {
               "name": "Opción 6 (Ads)",
-              "iframe": "https://welivesportz.cfd/futbol/espn2arg.php"
+              "iframe": "https://welivesportz.cfd/futbol/tntsportarg.php"
             },
             {
               "name": "Opción 7 (Extensión)",
-              "iframe": "https://bestleague.day/tok.html?get=RVNQTjJfQXJn"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 277355744,
-      "evento": "NBA: Los Angeles Lakers vs. Indiana Pacers",
-      "fecha": "2026-12-22 00:00:00",
-      "competencia": "NBA",
-      "logoUrl": "https://angulismo-pics.pages.dev/nba.png",
-      "team1Logo": null,
-      "team2Logo": null,
-      "canales": [
-        {
-          "name": "NBA",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=nba9"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 637164590,
-      "evento": "NBA: Los Angeles Clippers vs. Denver Nuggets",
-      "fecha": "2026-12-22 00:30:00",
-      "competencia": "NBA",
-      "logoUrl": "https://angulismo-pics.pages.dev/nba.png",
-      "team1Logo": null,
-      "team2Logo": null,
-      "canales": [
-        {
-          "name": "NBA",
-          "options": [
-            {
-              "name": "Opción 1",
-              "iframe": "https://streamtp99a.sbs/global1.php?stream=nba10"
+              "iframe": "https://bestleague.day/tok.html?get=VE5UX1Nwb3J0c19IRA"
             }
           ]
         }
